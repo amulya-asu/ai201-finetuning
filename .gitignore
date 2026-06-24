@@ -1,0 +1,49 @@
+# Secrets & credentials
+.env
+.env.local
+*.key
+credentials.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+.venv/
+venv/
+env/
+ENV/
+.vscode/
+.idea/
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*.ipynb_checkpoints/
+
+# ML/Torch
+*.pt
+*.pth
+saved_model/
+takemeter-model/
+
+# Temporary & working files
+archive/
+.claude/
+.DS_Store
+*.tmp
+_dump.json
+*.xlsx~
+
+# Large files (keep only final results)
+*.csv  # Intermediate CSVs in root (final is in results/)
+!results/*.csv
+
+# IDE & OS
+.vscode/
+.DS_Store
+Thumbs.db
+*.swp
+*.swo

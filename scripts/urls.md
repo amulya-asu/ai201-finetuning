@@ -1,0 +1,11 @@
+https://www.reddit.com/r/SkincareAddiction/comments/c1hrfz/misc_i_think_i_have_a_sheet_mask_addiction_have/
+https://www.reddit.com/r/AsianBeauty/comments/1pfo2g0/finally_finished_my_first_tub_of_daily_sheet_masks/
+https://www.reddit.com/r/AsianBeauty/comments/1tt9l44/do_sheet_masks_actually_do_anything/
+https://www.reddit.com/r/AsianBeauty/comments/11jme90/any_good_sheet_masks_for_acneprone_skin_that/
+https://www.reddit.com/r/AsianBeauty/comments/y02bnt/review_every_sheet_mask_ive_ever_tried_30/
+https://www.reddit.com/r/AsianBeauty/comments/q5a1ry/discussion_lets_talk_about_sheet_masks/
+https://www.reddit.com/r/AsianBeauty/comments/a5x216/do_sheet_masks_actually_work/
+https://www.reddit.com/r/AsianBeauty/comments/4ges89/anyone_else_feel_like_sheet_masks_arent_giving/
+https://old.reddit.com/r/SkincareAddiction/comments/17uxrkb/research_a_warning_before_you_buy_the_medicube/
+https://old.reddit.com/r/SkincareAddiction/comments/1kmpxgh/why_is_using_clay_masks_daily_too_much_research/
+https://old.reddit.com/r/AsianBeauty/comments/5sva6b/discussion_the_science_and_cell_biology_of/
